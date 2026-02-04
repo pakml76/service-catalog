@@ -1,0 +1,34 @@
+# Build
+target/
+build/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.gigaide/
+
+# Claude
+.claude/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# MCP
+mcp.json
